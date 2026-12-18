@@ -28,6 +28,8 @@ npx skills add hongge-ai/skills --list
 
 Before extraction, the agent checks the vendor default when available and offers a recommended portable destination, a custom path, or cancellation. 解包前先报告默认位置，支持选择推荐目录、自定义目录或取消。
 
+Choose shortcuts for the current user: Start menu, desktop, both, or neither. Existing links are never overwritten. 可选仅开始菜单、仅桌面、两者或都不创建；未明确选择时不创建，保留已有快捷方式。
+
 ## Releases · 仓库版号规则
 
 Use [Actions → Publish skills → Run workflow](https://github.com/hongge-ai/skills/actions/workflows/release.yml) on `main`. No version input is needed. Each release advances the highest stable `vX.Y.Z` tag by one decimal step. Ordinary pushes do not publish releases.
