@@ -1,0 +1,4 @@
+interface:
+  display_name: "网站设计总监"
+  short_description: "从受众与内容定位出发，共同推敲网站风格、交互体验与前端实现"
+  default_prompt: "请用 $site-design-director 先和我看站、讨论受众、内容和艺术方向，给出你的推荐和取舍。"
