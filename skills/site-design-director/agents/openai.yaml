@@ -1,0 +1,4 @@
+interface:
+  display_name: "网站设计总监"
+  short_description: "从受众和内容出发，比较多种网站视觉方案，完成交互设计与前端验证"
+  default_prompt: "请用 $site-design-director 根据我的站点目标和当前阶段，帮我判断设计方向、比较视觉方案或直接落地。"
